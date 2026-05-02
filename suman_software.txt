@@ -1,0 +1,15 @@
+Software Engineering is the systematic application of engineering principles, methods, and tools to the design, development, testing, deployment, and maintenance of software.
+
+In simple terms:
+👉 It is a disciplined approach to building reliable and efficient software.
+
+Key Points:
+Uses structured processes (like SDLC – Software Development Life Cycle)
+Focuses on quality, scalability, and maintainability
+Involves phases such as:
+Requirement analysis
+Design
+Implementation (coding)
+Testing
+Deployment
+Maintenance
